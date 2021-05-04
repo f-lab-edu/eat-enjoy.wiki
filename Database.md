@@ -1,1 +1,1 @@
-![](https://images.velog.io/images/sjhello/post/789ba58c-a60b-44e9-bd04-72455cd2c312/eatenjoyERD.png)
+![ERD](https://user-images.githubusercontent.com/62179707/117014946-443dd000-ad2c-11eb-8144-1cc5816448ac.PNG)
